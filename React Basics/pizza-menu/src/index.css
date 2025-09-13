@@ -1,0 +1,18 @@
+.container{
+    width: 90%;
+    margin: 0 auto;
+}
+
+.project_title{
+    background-color: red;
+    color: white;
+    padding: 0.1rem;
+    text-align: center;
+}
+
+footer{
+    background-color: antiquewhite;
+    padding: 1rem;
+    margin-top: 2rem;
+    text-align: center;
+}
